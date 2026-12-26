@@ -1,50 +1,167 @@
 
-<section class="home" id="home">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <div class="code-background">
-        &lt;html&gt;
-        &lt;body&gt;
-        developer = "Dhanunjaya";
-        skills = ["Java", "Python", "Cybersecurity"];
-        &lt;/body&gt;
-        &lt;/html&gt;
-    </div>
+    <title>Dhanunjaya Yadav | Portfolio</title>
 
-    <div class="home-content">
-        <p class="welcome">HELLO, WELCOME TO MY PORTFOLIO</p>
+    <!-- CSS CONNECTION -->
+    <link rel="stylesheet" href="style.css">
+</head>
 
-        <h1>
-            Hello,<br>
-            I'm <span>Dhanunjaya</span><br>
-            <span class="white-text">Developer</span>
-        </h1>
+<body>
 
-        <h2>Full Stack Developer | Cybersecurity Enthusiast</h2>
+    <!-- HOME SECTION -->
+    <section class="home" id="home">
 
-        <p class="description">
-            Computer Science Engineering student passionate about
-            software development, cybersecurity and data analytics.
-            I enjoy creating projects and exploring new technologies.
+        <div class="code-background">
+            &lt;html&gt;
+            &lt;body&gt;
+            developer = "Dhanunjaya Yadav";
+            skills = ["Java", "Python", "Cybersecurity"];
+            &lt;/body&gt;
+            &lt;/html&gt;
+        </div>
+
+        <div class="home-content">
+
+            <p class="welcome">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+            <h1>
+                Hello,<br>
+                I'm <span>Dhanunjaya Yadav</span><br>
+                <span class="white-text">Developer</span>
+            </h1>
+
+            <h2>Full Stack Developer | Cybersecurity Enthusiast</h2>
+
+            <p class="description">
+                Computer Science Engineering student passionate about
+                software development, cybersecurity and data analytics.
+                I enjoy creating projects and exploring new technologies.
+            </p>
+
+            <div class="home-buttons">
+                <a href="#projects" class="btn">View My Projects</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/mekala-dhanunjaya-yadav-881aa1385/"
+                   target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+
+                <a href="https://github.com/Dhanunjaya04"
+                   target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+
+        </div>
+
+        <div class="home-image">
+
+            <div class="photo-circle"></div>
+
+            <img src="images/profile.jpg"
+                 alt="Dhanunjaya Yadav">
+
+            <div class="tech-badge badge-python">PY</div>
+            <div class="tech-badge badge-java">JAVA</div>
+            <div class="tech-badge badge-js">JS</div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a Computer Science Engineering student interested in
+            Full Stack Development, Cybersecurity and Data Analytics.
+            I enjoy learning new technologies and building practical projects.
         </p>
+    </section>
 
-        <div class="home-buttons">
-            <a href="#projects" class="btn">View My Projects</a>
-            <a href="#contact" class="btn btn-outline">Contact Me</a>
+    <!-- SKILLS SECTION -->
+    <section class="skills" id="skills">
+        <h2>My Skills</h2>
+        <div class="skills-container">
+            <div>Java</div>
+            <div>Python</div>
+            <div>HTML</div>
+            <div>CSS</div>
+            <div>JavaScript</div>
+            <div>Cybersecurity</div>
+            <div>Data Analytics</div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects" id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-card">
+            <h3>Student Tracker</h3>
+            <p>
+                A student management project to track student details,
+                academic information and backlogs.
+            </p>
         </div>
 
-        <div class="social-links">
-            <a href="https://www.linkedin.com/in/mekala-dhanunjaya-yadav-881aa1385/" target="_blank">LinkedIn ↗</a>
-            <a href="https://github.com/Dhanunjaya04" target="_blank">GitHub ↗</a>
+        <div class="project-card">
+            <h3>Python Full Stack Development</h3>
+            <p>
+                A full stack development project using Python technologies.
+            </p>
         </div>
-    </div>
+    </section>
 
-    <div class="home-image">
-        <div class="photo-circle"></div>
-        <img src="images/profile.png" alt="Dhanunjaya Yadav">
+    <!-- EDUCATION SECTION -->
+    <section class="education" id="education">
+        <h2>Education</h2>
+        <div class="education-card">
+            <h3>B.Tech - Computer Science Engineering</h3>
+            <p>Rajeev Gandhi Memorial College of Engineering and Technology</p>
+            <p>Currently pursuing 3rd Year</p>
+        </div>
+    </section>
 
-        <div class="tech-badge badge-python">PY</div>
-        <div class="tech-badge badge-java">JAVA</div>
-        <div class="tech-badge badge-js">JS</div>
-    </div>
+    <!-- CERTIFICATIONS SECTION -->
+    <section class="certifications" id="certifications">
+        <h2>Certifications</h2>
+        <div class="certificate-card">
+            <h3>Generative AI Training Program (1-Month)</h3>
+            <p>MSME Certified</p>
+        </div>
+        <div class="certificate-card">
+            <h3>Deloitte Australian Data Analytics Job Simulation</h3>
+            <p>Completed</p>
+        </div>
+    </section>
 
-</section>
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+        <p>Let's connect and work together!</p>
+
+        <a href="mailto:your-email@example.com">
+            Send Me an Email
+        </a>
+
+        <p>
+            <a href="https://github.com/Dhanunjaya04"
+               target="_blank" rel="noopener noreferrer">GitHub</a>
+        </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Dhanunjaya Yadav. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JAVASCRIPT CONNECTION -->
+    <script src="script.js"></script>
+
+</body>
+</html>

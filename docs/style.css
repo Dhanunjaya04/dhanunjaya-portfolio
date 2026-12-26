@@ -1,15 +1,55 @@
 
-/* NEW DEVELOPER PORTFOLIO HERO DESIGN */
+/* GLOBAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
 body {
     background: #24262b;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
 }
 
+section {
+    padding: 80px 8%;
+}
+
+section h2 {
+    font-size: 34px;
+    color: #00e5c3;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* HEADER */
 header {
     background: #24262b;
     padding: 22px 7%;
 }
 
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    color: #00e5c3;
+}
+
+/* HOME SECTION */
 .home {
     min-height: 88vh;
     background:
@@ -75,6 +115,41 @@ header {
     max-width: 520px;
 }
 
+.home-buttons,
+.social-links {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00e5c3;
+    color: #24262b;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px rgba(0,229,195,0.3);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #00e5c3;
+    color: #00e5c3;
+}
+
+.social-links a {
+    color: #00e5c3;
+    text-decoration: none;
+}
+
 .home-image {
     position: relative;
     width: 440px;
@@ -92,9 +167,7 @@ header {
     height: 100%;
     object-fit: cover;
     object-position: center top;
-    border: none;
     border-radius: 0;
-    box-shadow: none;
     -webkit-mask-image: linear-gradient(to bottom, black 75%, transparent 100%);
     mask-image: linear-gradient(to bottom, black 75%, transparent 100%);
 }
@@ -121,24 +194,116 @@ header {
     align-items: center;
     justify-content: center;
     font-weight: 700;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
 }
 
-.badge-python {
-    top: 22%;
-    right: -5%;
+.badge-python { top: 22%; right: -5%; }
+.badge-java { bottom: 22%; left: -5%; }
+.badge-js { bottom: 10%; right: 8%; }
+
+/* ABOUT */
+.about p {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    color: #b9bbc2;
 }
 
-.badge-java {
-    bottom: 22%;
-    left: -5%;
+/* SKILLS */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
-.badge-js {
-    bottom: 10%;
-    right: 8%;
+.skills-container div {
+    background: #303238;
+    border: 1px solid #00e5c3;
+    padding: 15px 30px;
+    border-radius: 8px;
+    transition: 0.3s;
 }
 
+.skills-container div:hover {
+    background: #00e5c3;
+    color: #24262b;
+    transform: translateY(-5px);
+}
+
+/* PROJECTS */
+.project-card,
+.education-card,
+.certificate-card {
+    background: #303238;
+    border: 1px solid rgba(0,229,195,0.2);
+    padding: 25px;
+    border-radius: 12px;
+    margin: 20px auto;
+    max-width: 800px;
+    transition: 0.3s;
+}
+
+.project-card:hover,
+.education-card:hover,
+.certificate-card:hover {
+    transform: translateY(-5px);
+    border-color: #00e5c3;
+}
+
+.project-card h3,
+.education-card h3,
+.certificate-card h3 {
+    color: #00e5c3;
+    margin-bottom: 10px;
+}
+
+/* EDUCATION AND CERTIFICATIONS */
+.education-card p,
+.certificate-card p {
+    color: #b9bbc2;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    color: #b9bbc2;
+    margin-bottom: 15px;
+}
+
+.contact a {
+    color: #00e5c3;
+    text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+    background: #1c1e22;
+    padding: 25px;
+    text-align: center;
+    color: #b9bbc2;
+}
+
+/* ANIMATIONS */
+.home-content,
+.home-image {
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVE */
 @media (max-width: 850px) {
     .home {
         flex-direction: column-reverse;
@@ -164,5 +329,28 @@ header {
 
     .home-content h1 {
         font-size: 45px;
+    }
+}
+
+@media (max-width: 500px) {
+    section {
+        padding: 55px 6%;
+    }
+
+    .home-image {
+        width: 260px;
+        height: 290px;
+        min-width: 260px;
+    }
+
+    .photo-circle {
+        width: 240px;
+        height: 240px;
+    }
+
+    .tech-badge {
+        width: 48px;
+        height: 48px;
+        font-size: 12px;
     }
 }
